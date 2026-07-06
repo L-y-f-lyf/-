@@ -1,0 +1,44 @@
+{
+  "appId": "com.example.script-assistant",
+  "productName": "话术助手",
+  "directories": {
+    "output": "dist/build"
+  },
+  "files": [
+    "dist/main/**/*",
+    "dist/renderer/**/*",
+    "node_modules/**/*",
+    "package.json",
+    "logo.svg",
+    "build/icon.ico"
+  ],
+  "extraResources": [
+    {
+      "from": "public/",
+      "to": "public/"
+    },
+    {
+      "from": ".env",
+      "to": ".env"
+    },
+    {
+      "from": "build/icon.ico",
+      "to": "build/icon.ico"
+    }
+  ],
+  "win": {
+    "target": "nsis",
+    "icon": "build/icon.ico",
+    "publish": null
+  },
+  "mac": {
+    "target": "dmg",
+    "category": "public.app-category.productivity"
+  },
+  "nsis": {
+    "oneClick": false,
+    "allowToChangeInstallationDirectory": true,
+    "createDesktopShortcut": true,
+    "createStartMenuShortcut": true
+  }
+}
